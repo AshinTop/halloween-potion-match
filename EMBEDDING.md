@@ -3,7 +3,7 @@
 ## Player page and iframe source / 玩家页面与嵌入地址
 
 - Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-potion-match)
-- Iframe source / iframe 地址: `https://halloween-potion-match.crazy3d.org/`
+- Iframe source / iframe 地址: `https://crazy3d.org/embed/halloween-potion-match/`
 
 Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
 
@@ -14,7 +14,7 @@ Deploy `index.html`, `style.css`, `app.js`, `engine.js`, `effects.js`, `art.js`,
 
 ```html
 <iframe
-  src="https://halloween-potion-match.crazy3d.org/#recipe=1"
+  src="https://crazy3d.org/embed/halloween-potion-match/#recipe=1"
   title="Witch’s Potion Match"
   width="100%"
   height="654"

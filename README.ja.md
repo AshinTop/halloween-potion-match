@@ -44,7 +44,7 @@
 
 ## 記録と共有
 
-同じレシピで同じ操作をすると、同じ結果になります。最高得点、星、言語、音の設定はブラウザーに保存します。再読み込みではレシピを最初から始め、途中の盤面は復元しません。[レシピ 8 のリンク](https://halloween-potion-match.crazy3d.org/#recipe=8) で共有するのは開始配置で、プレイの再生データではありません。
+同じレシピで同じ操作をすると、同じ結果になります。最高得点、星、言語、音の設定はブラウザーに保存します。再読み込みではレシピを最初から始め、途中の盤面は復元しません。[レシピ 8 のリンク](https://crazy3d.org/embed/halloween-potion-match/#recipe=8) で共有するのは開始配置で、プレイの再生データではありません。
 
 ## よくある質問
 
@@ -60,14 +60,14 @@
 
 実際のブラウザーで、小さな iframe 内の画面を撮影しています。画面構成を示す画像であり、実機スマートフォンの性能テストではありません。
 
-[24 秒の紹介動画を見る](https://halloween-potion-match.crazy3d.org/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
+[24 秒の紹介動画を見る](https://crazy3d.org/embed/halloween-potion-match/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
 
 ## 自分のサイトに埋め込む
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-potion-match)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-potion-match.crazy3d.org/` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-potion-match)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-potion-match/` を使用してください。
 
 ```html
-<iframe src="https://halloween-potion-match.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-potion-match/"
   title="Witch’s Potion Match"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
