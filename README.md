@@ -44,7 +44,7 @@ Wait for a cascade to settle before the next swap. Restart and recipe selection 
 
 ## Records and reproducible recipes
 
-The same recipe and the same actions produce the same outcomes. Best scores, stars, language, and sound preference are stored locally. Reloading restarts the recipe; unfinished boards are not resumed. A link such as [recipe 8](https://halloween-potion-match.crazy3d.org/#recipe=8) shares its starting layout, not a replay.
+The same recipe and the same actions produce the same outcomes. Best scores, stars, language, and sound preference are stored locally. Reloading restarts the recipe; unfinished boards are not resumed. A link such as [recipe 8](https://crazy3d.org/embed/halloween-potion-match/#recipe=8) shares its starting layout, not a replay.
 
 ## FAQ
 
@@ -60,14 +60,14 @@ The same recipe and the same actions produce the same outcomes. Best scores, sta
 
 Actual game interface in a compact browser iframe. This illustrates the layout; it is not a physical-phone performance test.
 
-[Watch the 24-second introduction](https://halloween-potion-match.crazy3d.org/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
+[Watch the 24-second introduction](https://crazy3d.org/embed/halloween-potion-match/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
 
 ## Embed it on your site
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-potion-match). For embedding, use the direct game URL `https://halloween-potion-match.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-potion-match). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-potion-match/`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-potion-match.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-potion-match/"
   title="Witch’s Potion Match"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
